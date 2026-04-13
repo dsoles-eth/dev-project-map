@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-project-map"
+version = "0.1.0"
+description = "A local web-based dashboard that visualizes your codebase structure, imports, and dependencies for easier navigation and onboarding."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "networkx", "fastapi", "jinja2"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-project-map"
